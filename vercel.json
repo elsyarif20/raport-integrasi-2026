@@ -29,16 +29,13 @@
   "installCommand": "npm install --include=dev",
   "functions": {
     "api/raport.ts": {
-      "maxDuration": 30,
-      "runtime": "nodejs"
+      "maxDuration": 30
     },
     "api/google.ts": {
-      "maxDuration": 30,
-      "runtime": "nodejs"
+      "maxDuration": 30
     },
     "api/google-admin.ts": {
-      "maxDuration": 30,
-      "runtime": "nodejs"
+      "maxDuration": 30
     }
   },
   "rewrites": [
